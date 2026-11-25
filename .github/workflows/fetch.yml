@@ -67,7 +67,7 @@ jobs:
 
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -83,8 +83,20 @@ jobs:
         with:
           path: '.'
 
+      # GitHub sometimes can't see the just-uploaded artifact yet ("Found 0 artifact(s)").
+      # Try once, wait, try again; the job fails only if both attempts fail.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
   # Result-day push, after the CDN is updated so a tap opens fresh data.
