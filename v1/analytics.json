@@ -1,8 +1,8 @@
 {
   "categories": {
     "A": {
-      "average": 69438,
-      "median": 70901,
+      "average": 69643,
+      "median": 71228,
       "min": {
         "price": 23568,
         "date": "2018-12-05T08:00:00Z"
@@ -11,12 +11,12 @@
         "price": 139001,
         "date": "2026-11-04T08:00:00Z"
       },
-      "yoyChange": 23377,
-      "dataPoints": 221
+      "yoyChange": 5500,
+      "dataPoints": 222
     },
     "B": {
-      "average": 82166,
-      "median": 95856,
+      "average": 82201,
+      "median": 95372,
       "min": {
         "price": 30012,
         "date": "2020-03-18T08:00:00Z"
@@ -25,12 +25,12 @@
         "price": 150001,
         "date": "2023-10-18T08:00:00Z"
       },
-      "yoyChange": 5089,
-      "dataPoints": 221
+      "yoyChange": -25101,
+      "dataPoints": 222
     },
     "C": {
-      "average": 54867,
-      "median": 53011,
+      "average": 55032,
+      "median": 53506,
       "min": {
         "price": 22002,
         "date": "2020-03-18T08:00:00Z"
@@ -39,12 +39,12 @@
         "price": 95000,
         "date": "2026-07-08T08:00:00Z"
       },
-      "yoyChange": 16500,
-      "dataPoints": 221
+      "yoyChange": 14586,
+      "dataPoints": 222
     },
     "D": {
-      "average": 8176,
-      "median": 8809,
+      "average": 8188,
+      "median": 8834,
       "min": {
         "price": 2509,
         "date": "2018-11-07T08:00:00Z"
@@ -53,12 +53,12 @@
         "price": 13189,
         "date": "2022-11-09T08:00:00Z"
       },
-      "yoyChange": 2212,
-      "dataPoints": 221
+      "yoyChange": 2720,
+      "dataPoints": 222
     },
     "E": {
-      "average": 83729,
-      "median": 95856,
+      "average": 83879,
+      "median": 95878,
       "min": {
         "price": 30851,
         "date": "2018-12-05T08:00:00Z"
@@ -67,10 +67,10 @@
         "price": 158004,
         "date": "2023-10-18T08:00:00Z"
       },
-      "yoyChange": 5889,
-      "dataPoints": 221
+      "yoyChange": -1958,
+      "dataPoints": 222
     }
   },
-  "totalRounds": 221,
-  "generatedAt": "2026-12-09T09:30:16Z"
+  "totalRounds": 222,
+  "generatedAt": "2026-12-23T09:30:20Z"
 }
